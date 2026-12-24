@@ -2,7 +2,7 @@
 
 # Chisom Malvis
 
-Full stack engineer, working remotely. I build complete products, from the screen people touch to the database and servers behind it: web apps, Android apps, APIs and media pipelines. For every project I write down what broke and how I fixed it.
+Full stack engineer, working remotely from Port Harcourt and Asaba, Nigeria. I build complete products, from the screen people touch to the database and servers behind it: web apps, Android apps, APIs and media pipelines. For every project I write down what broke and how I fixed it.
 
 **[Portfolio](https://malvis-portfolio.vercel.app)** &nbsp;|&nbsp; **[Email](mailto:malvisanochie97@gmail.com)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/malvis-nwakonobi-67b644277/)** &nbsp;|&nbsp; **[Instagram](https://www.instagram.com/malvis.softwareengineer/)** &nbsp;|&nbsp; **[TikTok](https://www.tiktok.com/@buildwithmalvis)**
 

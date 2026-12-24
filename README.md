@@ -2,7 +2,7 @@
 
 # Chisom Malvis
 
-Full stack engineer in Lagos, Nigeria. I build complete products, from the screen people touch to the database and servers behind it: web apps, Android apps, APIs and media pipelines. For every project I write down what broke and how I fixed it.
+Full stack engineer, working remotely. I build complete products, from the screen people touch to the database and servers behind it: web apps, Android apps, APIs and media pipelines. For every project I write down what broke and how I fixed it.
 
 **[Portfolio](https://malvis-portfolio.vercel.app)** &nbsp;|&nbsp; **[Email](mailto:malvisanochie97@gmail.com)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/malvis-nwakonobi-67b644277/)**
 
@@ -80,6 +80,6 @@ More, including GbemiBakes, Kozy and Vidsof, is on my **[portfolio](https://malv
 
 ## Work with me
 
-I am open to full stack roles, remote or in Nigeria. I am happy to do a take-home task, or to walk you through any of these projects line by line.
+I am open to remote full stack roles. I am happy to do a take-home task, or to walk you through any of these projects line by line.
 
 **[malvisanochie97@gmail.com](mailto:malvisanochie97@gmail.com)**

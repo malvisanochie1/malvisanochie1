@@ -1,65 +1,116 @@
-<a href="https://malvis-portfolio.vercel.app"><img src="assets/banner.jpg" alt="Chisom Malvis, senior front end engineer" width="100%" /></a>
+<a href="https://malvis-portfolio.vercel.app"><img src="assets/banner.webp" alt="Chisom Malvis, senior front end engineer. A glass phone assembles itself from its layers." width="100%" /></a>
 
-# Chisom Malvis
+<div align="center">
 
-Senior front end engineer, working remotely from Port Harcourt and Asaba, Nigeria. The screen people touch is my specialty, and I build the full stack behind it: web apps, Android apps, APIs and media pipelines. For every project I write down what broke and how I fixed it.
+### Senior front end engineer who builds the full stack
 
-**[Portfolio](https://malvis-portfolio.vercel.app)** &nbsp;|&nbsp; **[Email](mailto:malvisanochie97@gmail.com)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/malvis-nwakonobi-67b644277/)** &nbsp;|&nbsp; **[Instagram](https://www.instagram.com/malvis.softwareengineer/)** &nbsp;|&nbsp; **[TikTok](https://www.tiktok.com/@buildwithmalvis)**
+Working remotely from Port Harcourt and Asaba, Nigeria.<br />
+The screen people touch is my specialty. Behind it I build the APIs, databases, Android apps and media pipelines,<br />
+and for every project I write down what broke and how I fixed it.
+
+**[Portfolio](https://malvis-portfolio.vercel.app)** &nbsp;·&nbsp; **[Email](mailto:malvisanochie97@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/malvis-nwakonobi-67b644277/)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/malvis.softwareengineer/)** &nbsp;·&nbsp; **[TikTok](https://www.tiktok.com/@buildwithmalvis)**
+
+</div>
+
+<br />
 
 ## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://asambodo.vercel.app"><img src="assets/asambodo.jpg" alt="Asambodo" /></a>
-      <h3>Asambodo</h3>
-      <p>A free CV builder you can simply talk to. It asks what is missing, writes the CV and never invents a fact.</p>
-      <p><sub>Next.js, Hono on Cloudflare Workers, Supabase, Groq and Gemini</sub></p>
-      <a href="https://asambodo.vercel.app">Open it</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/malvisanochie1/Welcheq"><img src="assets/welcheq.jpg" alt="Welcheq" /></a>
-      <h3>Welcheq</h3>
-      <p>Families far from an ageing parent see every caregiver visit, checked at the door, with one shared health record.</p>
-      <p><sub>Expo and React Native, Express, PostgreSQL with Prisma, Supabase Auth</sub></p>
-      <a href="https://welcheq-web.onrender.com">Open it</a> &nbsp;|&nbsp; <a href="https://github.com/malvisanochie1/Welcheq">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://malvis-portfolio.vercel.app"><img src="assets/letsfly.jpg" alt="LetsFly" /></a>
-      <h3>LetsFly</h3>
-      <p>Book a flight the way you would ask a travel agent. A voice assistant finds the flight, and it is paid for only after two yeses and a fingerprint.</p>
-      <p><sub>Expo and React Native, Gemini Live over WebSocket, Express, Duffel, Paystack</sub></p>
+      <a href="https://malvis-portfolio.vercel.app"><img src="assets/work/call-time.webp" alt="Call Time in use" width="100%" /></a>
+      <h3>Call Time</h3>
+      <p><b>Go live as a character, from an ordinary laptop.</b><br />A creator’s face and voice become a licensed character in real time, inside OBS, Zoom or Chrome. The heavy work runs on a rented GPU.</p>
+      <p><sub>Python, FastAPI, WebRTC, Next.js, Supabase, Runpod, Docker</sub></p>
       <a href="https://malvis-portfolio.vercel.app">Read the story</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/malvisanochie1/Recapsom"><img src="assets/recapsom.jpg" alt="Recapsom" /></a>
-      <h3>Recapsom</h3>
-      <p>One film in, several finished recap videos out. It studies the film once, writes and narrates each recap, and cuts the picture to match every sentence.</p>
-      <p><sub>Python, FFmpeg, Whisper, Gemini, Expo, Backblaze B2</sub></p>
-      <a href="https://github.com/malvisanochie1/Recapsom">Code</a>
+      <a href="https://asambodo.vercel.app"><img src="assets/work/asambodo.webp" alt="Asambodo in use" width="100%" /></a>
+      <h3>Asambodo</h3>
+      <p><b>A free CV builder you can simply talk to.</b><br />Say what you have done in your own words. It asks what is missing, writes the CV and never invents a fact.</p>
+      <p><sub>Next.js, Hono on Cloudflare Workers, Supabase, Groq, Gemini</sub></p>
+      <a href="https://asambodo.vercel.app">Open it</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://selit-kappa.vercel.app"><img src="assets/selit.jpg" alt="Selit" /></a>
-      <h3>Selit</h3>
-      <p>A student marketplace built to keep scammers out. The rules that protect students live in the database, where a modified app cannot skip them.</p>
-      <p><sub>Next.js, Expo and React Native, Supabase Postgres, a shared TypeScript package</sub></p>
-      <a href="https://selit-kappa.vercel.app">Open it</a> &nbsp;|&nbsp; <a href="https://github.com/malvisanochie1/selit">Code</a>
+      <a href="https://welcheq-web.onrender.com"><img src="assets/work/welcheq.webp" alt="Welcheq in use" width="100%" /></a>
+      <h3>Welcheq</h3>
+      <p><b>Know that the care you arranged is really happening.</b><br />Families far from an ageing parent see every caregiver visit, checked at the door, with one shared health record.</p>
+      <p><sub>Expo, React Native, Express, PostgreSQL, Prisma, Supabase Auth</sub></p>
+      <a href="https://welcheq-web.onrender.com">Open it</a> &nbsp;·&nbsp; <a href="https://github.com/malvisanochie1/Welcheq">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/malvisanochie1/eumasom"><img src="assets/eumasom.jpg" alt="Eumasom" /></a>
+      <a href="https://malvis-portfolio.vercel.app"><img src="assets/work/letsfly.webp" alt="LetsFly in use" width="100%" /></a>
+      <h3>LetsFly</h3>
+      <p><b>Book a flight the way you would ask a travel agent.</b><br />Call the assistant, say where and when, and it finds the best-value flight. It pays only after two yeses and your fingerprint.</p>
+      <p><sub>Expo, React Native, Gemini Live, Express, Duffel, Paystack</sub></p>
+      <a href="https://malvis-portfolio.vercel.app">Read the story</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/malvisanochie1/Recapsom"><img src="assets/work/recapsom.webp" alt="Recapsom in use" width="100%" /></a>
+      <h3>Recapsom</h3>
+      <p><b>One film in, several finished recap videos out.</b><br />It studies a film once, writes and narrates each recap, and cuts the picture to match every sentence.</p>
+      <p><sub>Python, FFmpeg, Whisper, Gemini, Expo, Backblaze B2</sub></p>
+      <a href="https://github.com/malvisanochie1/Recapsom">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://selit-kappa.vercel.app"><img src="assets/work/selit.webp" alt="Selit in use" width="100%" /></a>
+      <h3>Selit</h3>
+      <p><b>A student marketplace built to keep scammers out.</b><br />Buy, sell and find a room near campus. The rules that protect students live in the database, where a modified app cannot skip them.</p>
+      <p><sub>Next.js, Expo, React Native, Supabase Postgres</sub></p>
+      <a href="https://selit-kappa.vercel.app">Open it</a> &nbsp;·&nbsp; <a href="https://github.com/malvisanochie1/selit">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/malvisanochie1/eumasom"><img src="assets/work/eumasom.webp" alt="Eumasom in use" width="100%" /></a>
       <h3>Eumasom</h3>
-      <p>Show a business its website before selling it one. A few photos become a finished sample website and a short film, with no one opening a design tool.</p>
+      <p><b>Show a business its website before selling it one.</b><br />A few photos of a small business become a finished sample website and a short film, by themselves.</p>
       <p><sub>Python, OpenCV, TypeScript, Playwright, FFmpeg, Supabase</sub></p>
       <a href="https://github.com/malvisanochie1/eumasom">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://gbemibake.vercel.app"><img src="assets/work/gbemibakes.webp" alt="GbemiBakes in use" width="100%" /></a>
+      <h3>GbemiBakes</h3>
+      <p><b>Online ordering for a home bakery that cannot be overbooked.</b><br />Customers order by tapping, by voice note or by talking. Full days grey themselves out.</p>
+      <p><sub>Next.js, Express, PostgreSQL, Drizzle, Whisper, Gemini Live</sub></p>
+      <a href="https://gbemibake.vercel.app">Open it</a> &nbsp;·&nbsp; <a href="https://github.com/malvisanochie1/gbemibake">Code</a>
     </td>
   </tr>
 </table>
 
-More, including GbemiBakes, Kozy and Vidsof, is on my **[portfolio](https://malvis-portfolio.vercel.app)**, each with the problem, the decisions, what broke and how I fixed it.
+<details>
+<summary><b>What broke, and how I fixed it</b></summary>
+<br />
+
+| Project | What broke | Where it ended |
+| --- | --- | --- |
+| Asambodo | The premium look was breaking people’s names | Hiring software reads every name whole again. |
+| Call Time | The lips moved before the voice arrived | Lips and voice arrive together, with no lost frames. |
+| LetsFly | The assistant kept hearing itself | You can talk over a loudspeaker, like a normal call. |
+| Recapsom | The footage did not match the story | Every shot comes from the moment being described. |
+| Welcheq | New members were met by a blank screen | New members land on a welcome, not a white page. |
+| Selit | Protecting rules from the app itself | 52 tests prove a modified app cannot skip the rules. |
+
+Each one is explained in full on my [portfolio](https://malvis-portfolio.vercel.app): what went wrong, why, and the fix.
+
+</details>
+
+<details>
+<summary><b>More projects</b></summary>
+<br />
+
+- **Kozy**: short stays in Lagos, with someone you can call.
+- **Vidsof**: a video studio for phones that struggle.
+- **Metro Fortune**: three businesses, one clear front door.
+- **VYRE**: a drink launch told in 3D, without a single 3D file.
+- **[Tarra Coffee](https://github.com/malvisanochie1/koko)**: scroll from a seed to a cup of coffee.
+
+</details>
 
 ## How I work
 
@@ -72,9 +123,9 @@ More, including GbemiBakes, Kozy and Vidsof, is on my **[portfolio](https://malv
 
 | Area | Tools |
 | --- | --- |
-| Web | TypeScript, React, Next.js, Tailwind CSS, Three.js |
+| Front end | TypeScript, React, Next.js, Tailwind CSS, Three.js, Motion |
 | Mobile | React Native and Expo |
-| Backend | Node.js, Express, Hono, Python, FastAPI |
+| Back end | Node.js, Express, Hono, Python, FastAPI |
 | Data | PostgreSQL, Supabase, Prisma, Drizzle |
 | Running it | Vercel, Cloudflare Workers, Docker, GitHub Actions |
 

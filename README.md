@@ -1,4 +1,4 @@
-<a href="https://malvis-portfolio.vercel.app"><img src="assets/banner.webp" alt="Chisom Malvis, senior front end engineer. A glass phone assembles itself from its layers." width="100%" /></a>
+<a href="https://malvis-portfolio.vercel.app"><img src="assets/banner.webp" alt="Malvis, senior front end engineer. A phone floats inside a glass world." width="100%" /></a>
 
 <div align="center">
 

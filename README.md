@@ -51,11 +51,11 @@ and for every project I write down what broke and how I fixed it.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/malvisanochie1/Recapsom"><img src="assets/work/recapsom.webp" alt="Recapsom in use" width="100%" /></a>
+      <a href="https://recapsom.expo.app"><img src="assets/work/recapsom.webp" alt="Recapsom in use" width="100%" /></a>
       <h3>Recapsom</h3>
       <p><b>One film in, several finished recap videos out.</b><br />It studies a film once, writes and narrates each recap, and cuts the picture to match every sentence.</p>
       <p><sub>Python, FFmpeg, Whisper, Gemini, Expo, Backblaze B2</sub></p>
-      <a href="https://github.com/malvisanochie1/Recapsom">Code</a>
+      <a href="https://recapsom.expo.app">Open it</a> &nbsp;·&nbsp; <a href="https://github.com/malvisanochie1/Recapsom">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://selit-kappa.vercel.app"><img src="assets/work/selit.webp" alt="Selit in use" width="100%" /></a>
